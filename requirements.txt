@@ -1,0 +1,15 @@
+# ══════════════════════════════════════════════════════════════
+#   ACADCHAIN — Dépendances Python
+#   Fichier  : requirements.txt
+#   Auteur   : Ranya Belmaachi
+#   Installer : pip install -r requirements.txt
+# ══════════════════════════════════════════════════════════════
+
+# ── Interface web ──────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── Bibliothèques standard Python (incluses, pas à installer) ──
+# hashlib   → calcul des hash SHA-256
+# json      → stockage et sérialisation des données
+# os        → gestion des fichiers
+# datetime  → horodatage des blocs

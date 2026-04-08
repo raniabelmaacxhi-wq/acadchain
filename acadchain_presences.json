@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-04-08 11:29:44",
+    "donnees": {
+      "type": "genesis",
+      "message": "AcadChain — Initialisation du registre de présences",
+      "version": "1.0.0"
+    },
+    "hash_precedent": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "aa7b4652f4a9f6b24eb13dcb68f5e31c091b008fec4df5179d1a11d46052bfcb"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-04-08 11:31:05",
+    "donnees": {
+      "etudiant": "Ranya belmaachi",
+      "id_etudiant": "1234",
+      "filiere": "Réseaux & Télécoms",
+      "matiere": "genie  logiciel",
+      "professeur": "Dr.Jamal",
+      "salle": "amphi B",
+      "statut": "✅  Présent(e)",
+      "date": "2026-04-08",
+      "remarque": ""
+    },
+    "hash_precedent": "aa7b4652f4a9f6b24eb13dcb68f5e31c091b008fec4df5179d1a11d46052bfcb",
+    "hash": "533fbf1674b93d1093cbbb07d1abb3422d51cc631906bf63118d2af541a80579"
+  }
+]
